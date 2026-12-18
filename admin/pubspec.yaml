@@ -1,0 +1,52 @@
+name: matrial_admin
+description: "Admin Panel - Toko Material Tunas Harapan"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  provider: ^6.1.2
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.4.10
+  google_sign_in: ^6.3.0
+  fl_chart: ^0.69.0
+  intl: ^0.20.2
+  shared_preferences: ^2.3.3
+  image_picker: ^1.1.2
+  web: ^1.1.0
+  matrial_shared:
+    path: ../shared
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/drivers/Rinto.jpg
+    - assets/drivers/Ropi.jpg
+    - assets/drivers/Udin.jpg
+    - assets/drivers/Dina.jpg
+    - assets/drivers/Edi.jpg
+    - assets/drivers/Majir.jpg
+    - assets/drivers/Parmin.jpg
+    - assets/drivers/amin.png
+    - assets/drivers/ilham.png
+    - assets/drivers/joko.png
+    - assets/drivers/rado.png
+    - assets/drivers/rudi.png
+    - assets/drivers/satria.png
+    - assets/drivers/syahril.png
+    - assets/drivers/wardi.png

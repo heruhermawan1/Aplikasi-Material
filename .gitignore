@@ -1,0 +1,29 @@
+﻿# Flutter generated files
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+
+# Android generated files
+**/.gradle/
+**/local.properties
+**/.kotlin/
+
+# IDE
+.idea/
+**/.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Old Git backup
+.git-lama/

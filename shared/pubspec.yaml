@@ -1,0 +1,13 @@
+name: matrial_shared
+description: "Shared product store digunakan oleh admin & user app"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.4.10
